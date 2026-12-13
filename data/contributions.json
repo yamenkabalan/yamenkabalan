@@ -1,43 +1,8 @@
 {
   "login": "yamenkabalan",
-  "generated": "2026-12-12T18:24:29Z",
+  "generated": "2026-12-13T17:54:20Z",
   "total": 66,
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "weekday": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "weekday": 1
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "weekday": 2
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "weekday": 3
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "weekday": 4
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "weekday": 5
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "weekday": 6
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1857,6 +1822,11 @@
       "date": "2026-12-12",
       "count": 0,
       "weekday": 6
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0,
+      "weekday": 0
     }
   ]
 }
